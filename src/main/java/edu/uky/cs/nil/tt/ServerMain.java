@@ -52,7 +52,7 @@ public class ServerMain {
 	public static final String DEFAULT_DATABASE_FILE = "database.json";
 	
 	/** The key used to specify on which port the server should listen */
-	public static final String PORT_KEY = "p";
+	public static final String PORT_KEY = "port";
 	
 	/** The default port the server will listen on, if one is not specified */
 	public static final int DEFAULT_PORT = Settings.DEFAULT_PORT;
